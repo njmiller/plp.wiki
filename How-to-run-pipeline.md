@@ -28,3 +28,5 @@ For example, you would analyze an observation from 20231011 with the following p
     python ./igr_pipe.py a0v-ab-pypeit 20231011 -band HK
     
 This would analyze band "HK". The two possible options for this are "HK" and "YJ". It will read in a recipe file named "20231011.recipes" from the recipe_logs/ directory.
+
+In order to run the a0v-ab-pypeit step, the telgrid file must be downloaded and stored in the appropriate directory for Pypeit.
