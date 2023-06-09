@@ -10,8 +10,18 @@ This will go over the different outputs of each step of the pipeline. This is ev
 
 # Register-Sky
 
+* combined_sky - Combined sky image used for the calibration
+
 # Wvlsol-Sky
+
+Nothing is put into the output directory during this step. Everything that is done in this step is put into calibration directories
 
 # Stellar/Extended-AB/ONOFF
 
+* sn
+* spec
+* spec2d
+* var2d
+* variance
+* wvlcor_image
 # A0V-AB/ONOFF
