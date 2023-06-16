@@ -18,10 +18,13 @@ Nothing is put into the output directory during this step. Everything that is do
 
 # Stellar/Extended-AB/ONOFF
 
-* sn
-* spec
-* spec2d
-* var2d
-* variance
-* wvlcor_image
+* sn - The signal-to-noise
+* spec - The extracted spectra
+* spec2d - The 2D image after correcting for the shift but before averaging over y to get the spectra
+* var2d - The 2D variance image
+* variance - The variance spectra
+* wvlcor_image - The wavelength corrected/shifted maps (data, variance, profile_map, mask)
+
 # A0V-AB/ONOFF
+
+* spec_flattened - The telluric correction and star model for the A0V observation
