@@ -2,8 +2,8 @@ This will go over the different outputs of each step of the pipeline. This is ev
 
 # Flat
 
-* flat_off - The combined flat OFF image
-* flat_on - The combined flat ON image
+* flat_off - The combined flat image from all the data labelled OFF
+* flat_on - The combined flat image from all the data labelled ON
 * flat_normed - The combined flat ON image divided by a normalization factor
 * flat_on JSON - A JSON file storing the normalized background FWHM
 * QA plots - Plots of the boundaries of the different orders determined from the flat images
