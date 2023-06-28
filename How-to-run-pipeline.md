@@ -17,6 +17,12 @@ The order of pipeline processing is
 1. stellar-ab, extended-ab, stellar-onoff, extended-onoff
 1. a0v-ab-pypeit, a0v-onoff-pyepit
 
+To install the pipeline, you need to clone the repository and create symbolic links in the repository directory linking to the directory where the input data files are located, where the output files will be stores, and where the calibration files will be stored. This can be done through running the following commands in the main plp/ directory:
+
+    ln -s /path/to/indata ./indata
+    ln -s /path/to/outdata ./outdata
+    ln -s /path/to/calib ./calib
+
 To run the pipeline, you need to have a log file listing observation groups and recipe names to be applied. An example log file is in recipe_logs/ directory. 
 
 For example, you would analyze an observation from 20231011 with the following process
