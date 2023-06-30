@@ -14,4 +14,4 @@ In "iter_obsset", the default bands must be set if they are different from the d
 
 ## procedures/procedures_flat.py
 
-This has several spots that need to be modified.
+This has several spots that need to be modified. In "make_initial_flat_on", you need to add some code to describe if any processing need to be applied to all the raw images in the flat before being combined. In "identify_order_boundaries", a value for "max_sep_order" needs to be set based on the width of the orders and a value for "bound" should be set if a bound for the edge of the orders should be set. In "trace_order_boundaries", a value for "strict_objects" should be set based on whether you want separate detected objects to be stitched together to determine a single boundary and a value of "cent_x" should be set if the central area of the order may not be in the middle of the detector.
